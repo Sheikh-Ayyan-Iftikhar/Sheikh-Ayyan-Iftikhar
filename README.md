@@ -1,15 +1,15 @@
-# 👋 Hi, I'm Ayyan Iftikhar
+# 👋 Hi, I'm Sheikh Ayyan Iftikhar
 
-**Frontend Developer** | **Former Co-Founder & CTO — [AperaBoost]** | **Former Co-Founder — Markaaf Studio**
+**Full Stack Developer** | Product Builder @Aplinode | GTM Engineer @Conspera Former Co-Founder & CTO — AperaBoost | Former Co-Founder — Markaaf Studio
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sheikh-Ayyan-Iftikhar&style=flat-square)
 
-I build fast, responsive, and modern web experiences. I focus on clean code, performance, creativity, and user-friendly design.I lead product and technical growth as **FORMER Co-Founder & CTO at AperaBoost** — a former co-founder of **Markaaf Studio**.
+I build fast, responsive, and modern web experiences. I focus on Product building, software engneering and creativity. I lead product and technical growth as FORMER Co-Founder & CTO at AperaBoost — a former co-founder of Markaaf Studio.
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=safari&logoColor=white)](https://sheikh-ayyan.netlify.app)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=safari&logoColor=white)](https://sheikh-ayyan.vercel.app)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sheikh-Ayyan-Iftikhar)
-[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/AyanIftikhar.dev/)
-[![X](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/AYAN__Iftikhar)
+[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/Sheikh.Ayyan.Iftikhar.fb/)
+[![X](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Sheikh__Ayyan)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ayaniftikhar4567@gmail.com)
 
 ```javascript
