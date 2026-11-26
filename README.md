@@ -67,7 +67,7 @@ const developer = {
 
 ## 📊 3D Contribution Graph
 
-![3D Contributions](https://raw.githubusercontent.com/Sheikh-Ayyan-Iftikhar/Sheikh-Ayyan-Iftikhar-/main/profile-3d-contrib/profile-green-animate.svg)
+![3D Contributions](https://raw.githubusercontent.com/Sheikh-Ayyan-Iftikhar/Sheikh-Ayyan-Iftikhar/main/profile-3d-contrib/profile-green-animate.svg)
 
 ## 📊 GitHub Stats
 
