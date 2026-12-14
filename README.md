@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sheikh Ayyan Iftikhar
 
-**Full Stack Developer** | Product Builder @Aplinode | GTM Engineer @Conspera | Former Co-Founder & CTO — AperaBoost | Former Co-Founder — Markaaf Studio
+**Full Stack Developer** | GTM Engineer @Conspera | Former Co-Founder & CTO — AperaBoost | Former Co-Founder — Markaaf Studio
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sheikh-Ayyan-Iftikhar&style=flat-square)
 
